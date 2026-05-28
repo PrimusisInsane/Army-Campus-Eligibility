@@ -1,0 +1,6 @@
+Python 
+Vs Code
+Pip
+Git
+GitHub
+pytest
